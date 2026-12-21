@@ -1110,7 +1110,7 @@
      "id": "27589b",
      "img": "images/cut/014-27589b.png",
      "price_auto": "$50",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -1400,7 +1400,7 @@
      "id": "053512",
      "img": "images/cut/017-053512.png",
      "price_auto": "$159.99",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "slide": 3,
@@ -1805,7 +1805,7 @@
      "id": "fa99d9",
      "img": "images/cut/021-fa99d9.png",
      "price_auto": "$446",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -2359,9 +2359,7 @@
      "note": "",
      "slide": 3,
      "id": "358d2c",
-     "img": "images/cut/028-358d2c.png",
-     "price_auto": "$94.97",
-     "price_checked": "2026-12-15"
+     "img": "images/cut/028-358d2c.png"
     }
    ],
    "posted_at": null,
@@ -2693,8 +2691,8 @@
      "slide": 3,
      "id": "1e9221",
      "img": "images/cut/031-1e9221.png",
-     "price_auto": "CA$535",
-     "price_checked": "2026-12-15"
+     "price_auto": "$289.99",
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -2795,7 +2793,7 @@
      "id": "de08d7",
      "img": "images/cut/032-de08d7.png",
      "price_auto": "$179",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Exact",
@@ -2936,7 +2934,7 @@
      "id": "a57c94",
      "img": "images/cut/033-a57c94.png",
      "price_auto": "$249",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "posted_at": null,
@@ -3031,9 +3029,7 @@
      "note": "",
      "slide": 4,
      "id": "2da40f",
-     "img": "images/cut/034-2da40f.png",
-     "price_auto": "$120",
-     "price_checked": "2026-12-15"
+     "img": "images/cut/034-2da40f.png"
     }
    ],
    "posted_at": null,
@@ -3110,8 +3106,8 @@
      "price": "$375",
      "id": "34c04b",
      "img": "images/cut/035-34c04b.png",
-     "price_auto": "CA$566",
-     "price_checked": "2026-12-15"
+     "price_auto": "$375",
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -3127,8 +3123,8 @@
      "slide": 4,
      "id": "695fb0",
      "img": "images/cut/035-695fb0.png",
-     "price_auto": "CA$130",
-     "price_checked": "2026-12-15"
+     "price_auto": "$179.99",
+     "price_checked": "2026-12-21"
     }
    ],
    "posted_at": null,
@@ -3435,7 +3431,7 @@
      "id": "aacd49",
      "img": "images/cut/038-aacd49.png",
      "price_auto": "$159",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "posted_at": null,
@@ -3534,7 +3530,7 @@
      "id": "da111f",
      "img": "images/cut/039-da111f.png",
      "price_auto": "$450",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -4063,8 +4059,8 @@
      "slide": 4,
      "id": "42fd6e",
      "img": "images/cut/045-42fd6e.png",
-     "price_auto": "$219",
-     "price_checked": "2026-12-15"
+     "price_auto": "$150.95",
+     "price_checked": "2026-12-21"
     }
    ],
    "posted_at": null,
@@ -4166,7 +4162,7 @@
      "id": "ffe0bb",
      "img": "images/cut/046-ffe0bb.png",
      "price_auto": "$269",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "posted_at": null,
@@ -4332,7 +4328,7 @@
      "id": "daa649",
      "img": "images/cut/048-daa649.png",
      "price_auto": "$129",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "posted_at": null,
@@ -4418,7 +4414,7 @@
      "type": "watch",
      "price": "$16,000",
      "price_auto": "$16,000",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -4435,7 +4431,7 @@
      "id": "cb4d83",
      "img": "images/cut/049-cb4d83.png",
      "price_auto": "$159",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -4585,7 +4581,7 @@
      "type": "watch",
      "price": "$59,000",
      "price_auto": "$59,000",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -4602,7 +4598,7 @@
      "id": "76fb78",
      "img": "images/cut/050-76fb78.png",
      "price_auto": "$149",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "slide": 4,
@@ -4702,8 +4698,8 @@
      "slide": 3,
      "id": "56d910",
      "img": "images/cut/051-56d910.png",
-     "price_auto": "CA$275",
-     "price_checked": "2026-12-15"
+     "price_auto": "$149.99",
+     "price_checked": "2026-12-21"
     }
    ],
    "posted_at": null,
@@ -4856,8 +4852,8 @@
      "slide": 3,
      "id": "5a5862",
      "img": "images/cut/053-5a5862.png",
-     "price_auto": "$19.99",
-     "price_checked": "2026-12-15"
+     "price_auto": "$23.99",
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -4884,8 +4880,8 @@
      "slide": 5,
      "id": "0c140e",
      "img": "images/cut/053-0c140e.png",
-     "price_auto": "CA$56",
-     "price_checked": "2026-12-15"
+     "price_auto": "$35.98",
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -5346,7 +5342,7 @@
      "id": "2701f2",
      "img": "images/cut/058-2701f2.png",
      "price_auto": "$390",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -5506,8 +5502,8 @@
      "slide": 3,
      "id": "7b7111",
      "img": "images/cut/060-7b7111.png",
-     "price_auto": "€239.95",
-     "price_checked": "2026-12-15"
+     "price_auto": "$300",
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -5522,8 +5518,8 @@
      "slide": 4,
      "id": "6adfab",
      "img": "images/cut/060-6adfab.png",
-     "price_auto": "$362",
-     "price_checked": "2026-12-15"
+     "price_auto": "$245",
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -5728,7 +5724,7 @@
      "id": "46c9c9",
      "img": "images/cut/062-46c9c9.png",
      "price_auto": "$25",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -7523,7 +7519,7 @@
      "img": "images/cut/081-5b994f.png",
      "id": "5b994f",
      "price_auto": "$449",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -8125,8 +8121,8 @@
      "slide": 3,
      "id": "165d68",
      "img": "images/cut/087-165d68.png",
-     "price_auto": "CA$176",
-     "price_checked": "2026-12-15"
+     "price_auto": "$120",
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -8371,8 +8367,8 @@
      "slide": 3,
      "id": "36d6fd",
      "img": "images/cut/090-36d6fd.png",
-     "price_auto": "$64.99",
-     "price_checked": "2026-12-15"
+     "price_auto": "$35.99",
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -8453,7 +8449,7 @@
      "id": "012c71",
      "img": "images/cut/091-012c71.png",
      "price_auto": "$160",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Exact",
@@ -8469,8 +8465,8 @@
      "slide": 3,
      "id": "7574b4",
      "img": "images/cut/091-7574b4.png",
-     "price_auto": "CA$205",
-     "price_checked": "2026-12-15"
+     "price_auto": "$115",
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -8949,7 +8945,7 @@
      "id": "4041c2",
      "img": "images/cut/097-4041c2.png",
      "price_auto": "$3,777",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
@@ -10004,7 +10000,7 @@
      "id": "e2ad4e",
      "img": "images/cut/107-e2ad4e.png",
      "price_auto": "$87.95",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -10352,7 +10348,7 @@
      "id": "6417b7",
      "img": "images/cut/111-6417b7.png",
      "price_auto": "$219",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -10836,8 +10832,8 @@
      "slide": 4,
      "id": "0febef",
      "img": "images/cut/116-0febef.png",
-     "price_auto": "CA$70",
-     "price_checked": "2026-12-15"
+     "price_auto": "$60",
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -10929,7 +10925,7 @@
      "id": "427e63",
      "img": "images/cut/117-427e63.png",
      "price_auto": "¥31,900",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -11132,7 +11128,7 @@
      "id": "89eb21",
      "img": "images/cut/119-89eb21.png",
      "price_auto": "$129.99",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     }
    ],
    "photo_options": [
@@ -11326,7 +11322,7 @@
      "id": "859edc",
      "img": "images/cut/121-859edc.png",
      "price_auto": "$975",
-     "price_checked": "2026-12-15"
+     "price_checked": "2026-12-21"
     },
     {
      "label": "Similar",
